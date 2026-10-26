@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy William Moreno</h1>
-<h3 align="center">Desarrollador Frontend apasionado de Perú 🇵🇪</h3>
+<h3 align="center">Desarrollador Full Stack apasionado de Perú 🇵🇪</h3>
 <h4 align="center">Construyendo experiencias web modernas y funcionales</h4>
 
 <br><br><br>
