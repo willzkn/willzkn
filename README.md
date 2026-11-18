@@ -28,3 +28,4 @@ Hablo español e inglés.
 <br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=willzkn&bg_color=00000000&color=7d8590&line=0e75b6&point=0e75b6&hide_border=true&hide_title=true" alt="Actividad en GitHub" />
+
